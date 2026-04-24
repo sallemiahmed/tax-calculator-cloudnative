@@ -1,0 +1,11 @@
+{
+  "name": "tax-calculator",
+  "version": "1.0.0",
+  "description": "Simple Tax Calculator web app with Jasmine unit tests",
+  "scripts": {
+    "test": "jasmine --config=jasmine.json"
+  },
+  "devDependencies": {
+    "jasmine": "^5.1.0"
+  }
+}
